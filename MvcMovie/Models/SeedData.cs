@@ -51,6 +51,30 @@ public static class SeedData
                     Genre = "Western",
                     Price = 3.99M,
                     Rating = "R"
+                },
+                new Movie
+                {
+                    Title = "Wall-E",
+                    ReleaseDate = DateTime.Parse("2008-6-27"),
+                    Genre = "Sci-Fi",
+                    Price = 8.99M,
+                    Rating = "G"
+                },
+                new Movie
+                {
+                    Title = "A Bugs Life",
+                    ReleaseDate = DateTime.Parse("1998-11-14"),
+                    Genre = "Kids",
+                    Price = 3.99M,
+                    Rating = "G"
+                },
+                new Movie
+                {
+                    Title = "Captain America: Civil War",
+                    ReleaseDate = DateTime.Parse("2016-5-6"),
+                    Genre = "Action",
+                    Price = 14.99M,
+                    Rating = "PG13"
                 }
             );
             context.SaveChanges();
